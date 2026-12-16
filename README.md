@@ -12,7 +12,7 @@ Objective: Evaluate whether historical retail sales data for a small farm grocer
 
 In 2026, I carried out research for my master's thesis from January to November.
 
-The final paper is published at the following link: https://scholarworks.lib.csusb.edu/etd/2553/.  The abstract and introduction chapter provide a summary of my 120 page publication.
+The final paper is published at the following link: https://scholarworks.lib.csusb.edu/etd/2553/.  The abstract and introduction chapter provide a summary of my 120-page publication.
 
 ## Project Overview
 
