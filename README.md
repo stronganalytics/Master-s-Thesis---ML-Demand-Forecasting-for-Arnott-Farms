@@ -1,5 +1,7 @@
- - In 2026, I carried out research for my Master's Thesis from January to November.
- - The final paper is published at the following link: https://scholarworks.lib.csusb.edu/etd/2553/.  The abstract and introduction chapter provide a summary of my 120 page publication.
+In 2026, I carried out research for my Master's Thesis from January to November.
+
+The final paper is published at the following link: https://scholarworks.lib.csusb.edu/etd/2553/.  The abstract and introduction chapter provide a summary of my 120 page publication.
+
  - By reaching out to business owners in my network, I was able to secure access to the point-of-sale system for a small farm's adjoining grocery store.  
  - I extracted ten years of point-of-sale transactions, and then appended and transformed the transaction data using pandas.
  - I then used scikit-learn to develop and run machine learning regression models, including Random Forest, XGBoost, LightGBM, and LSTM.
